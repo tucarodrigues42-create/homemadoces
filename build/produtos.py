@@ -103,7 +103,7 @@ FOTOS = {
     "Mini panetone": ("mini-panetone", "Latas de mini panetone da Homemade e um mini panetone"),
     "Biscoitinhos": ("biscoitinhos", "Biscoitinhos recheados de doce de leite no saquinho de presente"),
     "Pão de mel": ("pao-de-mel", "Pão de mel com casquinha de chocolate, embrulhado em tecido xadrez"),
-    "Bolos de festa": ("bolos-de-festa-mesa", "Mesa de festa com bolos decorados em branco e rosa, flores e velas"),
+    "Bolos de festa": ("bolo-de-festa-colorido", "Bolo de festa alto decorado com babados coloridos em rosa, lilás, amarelo e azul, com laços de fita rosa"),
     "Bentô cake": ("bento-cake-azul", "Bentô cake decorado em azul e branco na embalagem, com cartão"),
     "Cestas": ("cesta-cafe-da-manha", "Cesta vermelha com pães, bolo, suco, salgados e laço de presente"),
     "Docinhos": ("docinhos-caixa", "Caixa de docinhos variados decorados, com girassóis ao redor"),
