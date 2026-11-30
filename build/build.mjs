@@ -112,6 +112,18 @@ function categoria(nome, intro, itens, aberta) {
     + `${tem(intro) ? `<p class="cat-intro">${e(intro)}</p>` : ''}<ul class="menu-list">${li}</ul></details>`;
 }
 
+// Natal: cartões agrupados pelo campo "grupo" (na ordem em que aparecem); sem grupo, vão primeiro.
+function vitrineNatal(itens) {
+  const grupos = [];
+  for (const p of visiveis(itens).filter((p) => p.destaque)) {
+    const t = tem(p.grupo) ? p.grupo.trim() : '';
+    let g = grupos.find((x) => x.t === t);
+    if (!g) { g = { t, itens: [] }; if (t) grupos.push(g); else grupos.unshift(g); }
+    g.itens.push(p);
+  }
+  return grupos.map((g) => `${g.t ? `<h3 class="natal-sub">${e(g.t)}</h3>\n      ` : ''}<ul class="product-grid">\n        ${g.itens.map(card).join('\n        ')}\n      </ul>`).join('\n      ');
+}
+
 // ---------- seções ----------
 function secaoNatal() {
   const N = C.natal;
@@ -137,9 +149,7 @@ function secaoNatal() {
         </div>
         ${lead(N.texto)}
       </div>
-      <ul class="product-grid">
-        ${vitrine(N.itens)}
-      </ul>${mesa}
+      ${vitrineNatal(N.itens)}${mesa}
       <div class="menu-full">
         ${categoria(N.nome_no_cardapio || N.kicker, N.intro_no_cardapio, N.itens, true)}
       </div>

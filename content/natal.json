@@ -9,88 +9,188 @@
   "itens": [
     {
       "nome": "Panetone cookie de ninho com Nutella",
+      "grupo": "Panetones",
       "preco": "120,00",
-      "descricao": "Recheado com brigadeiro branco cremoso, pedaços de cookie e uma generosa camada de Nutella. Em média 850 g.",
+      "descricao": "Recheado com muito brigadeiro branco cremoso, pedaços de cookie e uma generosa camada de Nutella. Uma combinação irresistível para os amantes de chocolate e leite Ninho. Em média 850 g.",
       "foto": "/assets/img/produtos/panetone-ninho-nutella.webp",
-      "foto_alt": "Panetone cortado mostrando o recheio cremoso, com caixa da Homemade",
+      "foto_alt": "Panetone cortado com recheio de brigadeiro branco, cookie e Nutella, com caixa da Homemade",
+      "destaque": true,
+      "disponivel": true
+    },
+    {
+      "nome": "Panetone nuvem",
+      "grupo": "Panetones",
+      "preco": "120,00",
+      "descricao": "Uma combinação especial de brigadeiro cremoso, pedaços de brownie e nossa irresistível nhá de Ninho. Acompanha um potinho extra de nhá para você finalizar seu panetone. Em média 850 g.",
+      "foto": "/assets/img/produtos/panetone-nuvem.webp",
+      "foto_alt": "Panetone cortado com brigadeiro e brownie, recebendo nhá de Ninho por cima",
       "destaque": true,
       "disponivel": true
     },
     {
       "nome": "Panetone brownie com caramelo",
+      "grupo": "Panetones",
       "preco": "100,00",
-      "descricao": "Massa macia e intensa, recheada com caramelo salgado e brigadeiro cremoso. Em média 850 g.",
+      "descricao": "Massa de brownie macia e intensa, recheada com caramelo salgado e brigadeiro cremoso. Uma combinação irresistível de chocolate, doce e um toque de sal na medida certa. Em média 850 g.",
       "foto": "/assets/img/produtos/panetone-brownie-caramelo.webp",
-      "foto_alt": "Panetone cortado com recheio de brownie e caramelo",
+      "foto_alt": "Panetone de brownie cortado com recheio de caramelo e brigadeiro",
       "destaque": true,
       "disponivel": true
     },
     {
       "nome": "Panetone com gotas de chocolate",
+      "grupo": "Panetones",
       "preco": "55,00",
-      "descricao": "Massa artesanal, macia e aromática, com aromas naturais e generosas gotas de chocolate.",
+      "descricao": "Massa artesanal, macia e aromática, preparada com aromas naturais e generosas gotas de chocolate. Um clássico natalino feito com carinho e sabor na medida certa!",
       "foto": "/assets/img/produtos/panetone-gotas-chocolate.webp",
       "foto_alt": "Panetone inteiro na forma, com caixa Feliz Natal",
       "destaque": true,
       "disponivel": true
     },
     {
-      "nome": "Mini panetone",
-      "preco": "50,00",
-      "descricao": "Recheado com brigadeiro branco cremoso, pedaços de cookie e uma generosa camada de Nutella.",
+      "nome": "Mini panetones",
+      "grupo": "Panetones",
+      "preco": "45,00 a 50,00",
+      "descricao": "Aproximadamente 200 g cada. Cookie de Ninho com Nutella, R$ 50,00. Brownie com caramelo, R$ 45,00. Nuvem, R$ 45,00.",
       "foto": "/assets/img/produtos/mini-panetone.webp",
       "foto_alt": "Latas de mini panetone da Homemade e um mini panetone",
       "destaque": true,
       "disponivel": true
     },
     {
-      "nome": "Mini panetone brownie com caramelo",
-      "preco": "45,00",
-      "descricao": "Massa macia e intensa, recheada com caramelo salgado, brownie e brigadeiro cremoso.",
-      "foto": "",
-      "foto_alt": "",
-      "destaque": false,
+      "nome": "Doces natalinos",
+      "grupo": "Docinhos e mimos",
+      "preco": "40,00",
+      "descricao": "Caixinha com 6 docinhos variados, sendo 3 carimbados e 3 decorados com detalhes em pasta de leite Ninho.",
+      "foto": "/assets/img/produtos/natal-doces-caixa-6.webp",
+      "foto_alt": "Caixa verde com seis docinhos de Natal decorados e cartão",
+      "destaque": true,
       "disponivel": true
     },
     {
-      "nome": "Biscoitinhos",
+      "nome": "Docinhos natalinos",
+      "grupo": "Docinhos e mimos",
       "preco": "22,00",
-      "descricao": "8 biscoitinhos caseiros que derretem na boca, recheados com doce de leite.",
+      "descricao": "Caixinha com 4 docinhos variados, sendo 2 carimbados e 2 decorados com detalhes em pasta de leite Ninho.",
+      "foto": "/assets/img/produtos/natal-docinhos-caixa-4.webp",
+      "foto_alt": "Caixinha com quatro docinhos de Natal decorados",
+      "destaque": true,
+      "disponivel": true
+    },
+    {
+      "nome": "Pão de mel",
+      "grupo": "Docinhos e mimos",
+      "preco": "20,00",
+      "descricao": "Massa caseira fofinha com toque de especiarias, recheada com doce de leite e coberta com uma fina e delicada casquinha de chocolate.",
+      "foto": "/assets/img/produtos/pao-de-mel.webp",
+      "foto_alt": "Pão de mel com casquinha de chocolate, embrulhado em tecido xadrez",
+      "destaque": true,
+      "disponivel": true
+    },
+    {
+      "nome": "Biscoitos natalinos",
+      "grupo": "Docinhos e mimos",
+      "preco": "22,00",
+      "descricao": "8 biscoitinhos caseiros, delicados e que derretem na boca, recheados com doce de leite. Podemos carimbar com a logo da sua marca!",
       "foto": "/assets/img/produtos/biscoitinhos.webp",
       "foto_alt": "Biscoitinhos recheados de doce de leite no saquinho de presente",
       "destaque": true,
       "disponivel": true
     },
     {
-      "nome": "Pão de mel",
-      "preco": "20,00",
-      "descricao": "Massa caseira fofinha com especiarias, recheada com doce de leite e casquinha de chocolate.",
-      "foto": "/assets/img/produtos/pao-de-mel.webp",
-      "foto_alt": "Pão de mel com casquinha de chocolate, embrulhado em tecido xadrez",
+      "nome": "Bombom cookie",
+      "grupo": "Docinhos e mimos",
+      "preco": "22,00",
+      "descricao": "8 unidades de uma combinação deliciosa: uma camada de cookie e outra de chocolate.",
+      "foto": "/assets/img/produtos/bombom-cookie.webp",
+      "foto_alt": "Saquinho de bombons de cookie com chocolate ao lado da embalagem da Homemade",
+      "destaque": true,
+      "disponivel": true
+    },
+    {
+      "nome": "Bites de brownie",
+      "grupo": "Docinhos e mimos",
+      "preco": "25,00",
+      "descricao": "Pedacinhos de brownie macios, cobertos com uma deliciosa camada de chocolate.",
+      "foto": "/assets/img/produtos/bites-de-brownie.webp",
+      "foto_alt": "Pedacinhos de brownie cobertos de chocolate no saquinho de presente",
+      "destaque": true,
+      "disponivel": true
+    },
+    {
+      "nome": "Guirlanda de brownie",
+      "grupo": "Sobremesas para a ceia",
+      "preco": "140,00",
+      "descricao": "Base de brownie macio, recheada com brigadeiro cremoso e decorada com morangos frescos, cerejas e um delicado laço natalino.",
+      "foto": "/assets/img/produtos/guirlanda-de-brownie.webp",
+      "foto_alt": "Guirlanda de brownie com morangos, cerejas e laço vermelho",
+      "destaque": true,
+      "disponivel": true
+    },
+    {
+      "nome": "Guirlanda choux cream",
+      "grupo": "Sobremesas para a ceia",
+      "preco": "160,00",
+      "descricao": "10 choux cream recheadas com nosso creme aerado de pistache, finalizadas com ganache de chocolate nobre, pedaços de pistache e um lindo laço decorativo. Uma combinação delicada e sofisticada!",
+      "foto": "/assets/img/produtos/guirlanda-choux-cream.webp",
+      "foto_alt": "Guirlanda de choux cream com pistache, ganache e laço vermelho",
+      "destaque": true,
+      "disponivel": true
+    },
+    {
+      "nome": "Torta Charlotte",
+      "grupo": "Sobremesas para a ceia",
+      "preco": "165,00",
+      "descricao": "Delicadas camadas de pão de ló, creme pâtissière e geleia artesanal de morango, envolvidas por biscoitos champanhe e finalizadas com frutas vermelhas. Uma sobremesa clássica, leve e delicada! Serve de 8 a 10 pessoas.",
+      "foto": "/assets/img/produtos/torta-charlotte.webp",
+      "foto_alt": "Torta Charlotte cortada, com camadas de pão de ló, creme e frutas vermelhas",
+      "destaque": true,
+      "disponivel": true
+    },
+    {
+      "nome": "Travessa de brownie",
+      "grupo": "Sobremesas para a ceia",
+      "preco": "150,00",
+      "descricao": "Uma sobremesa generosa, com aproximadamente 2 kg, ideal para compartilhar. Serve de 10 a 12 pessoas e combina camadas de nhá de Ninho, brigadeiro cremoso e brownie, intercaladas para uma mistura irresistível de texturas e sabores!",
+      "foto": "/assets/img/produtos/travessa-de-brownie.webp",
+      "foto_alt": "Travessa de brownie em camadas com farofa de brownie por cima",
+      "destaque": true,
+      "disponivel": true
+    },
+    {
+      "nome": "Banana pudding",
+      "grupo": "Sobremesas para a ceia",
+      "preco": "140,00",
+      "descricao": "Camadas de creme inglês, nhá de Ninho, banana caramelizada com flor de sal e biscoito maltado. Uma combinação delicada e cremosa, com o equilíbrio perfeito entre doce e salgado. Serve de 10 a 12 pessoas!",
+      "foto": "/assets/img/produtos/banana-pudding.webp",
+      "foto_alt": "Banana pudding em camadas com biscoito maltado por cima",
+      "destaque": true,
+      "disponivel": true
+    },
+    {
+      "nome": "Pavlova desconstruída",
+      "grupo": "Sobremesas para a ceia",
+      "preco": "150,00",
+      "descricao": "Uma combinação delicada de creme inglês, geleia de morango, nhá de Ninho e discos crocantes de suspiro. Uma sobremesa leve, cremosa e cheia de texturas. Aproximadamente 2 kg, serve de 10 a 12 pessoas!",
+      "foto": "/assets/img/produtos/pavlova-desconstruida.webp",
+      "foto_alt": "Pavlova com suspiros, morangos e camadas de creme e geleia",
+      "destaque": true,
+      "disponivel": true
+    },
+    {
+      "nome": "Panelinha de cookie",
+      "grupo": "Sobremesas para a ceia",
+      "preco": "120,00",
+      "descricao": "Nosso famoso cookie de Red Velvet, recheado com brigadeiro branco cremoso e geleia artesanal de morango. Uma combinação irresistível, perfeita para compartilhar! Aproximadamente 1 kg, serve de 6 a 8 pessoas.",
+      "foto": "/assets/img/produtos/panelinha-de-cookie.webp",
+      "foto_alt": "Panelinha de cookie red velvet sendo servida com colher",
       "destaque": true,
       "disponivel": true
     }
   ],
-  "mesa_titulo": "Mesa de Natal",
-  "mesa_titulo_italico": "sob encomenda.",
-  "mesa_texto": "Tortas no pote, guirlandas e caixas de brigadeiro para a ceia. Sabores, tamanhos e preços pelo WhatsApp.",
-  "mesa_botao": "Encomendar pelo WhatsApp",
-  "galeria": [
-    {
-      "foto": "/assets/img/produtos/natal-mesa-tortas.webp",
-      "foto_alt": "Três tortas no pote decoradas para o Natal"
-    },
-    {
-      "foto": "/assets/img/produtos/natal-guirlanda-brownie.webp",
-      "foto_alt": "Guirlanda de chocolate com morangos e laço vermelho"
-    },
-    {
-      "foto": "/assets/img/produtos/natal-brigadeiros.webp",
-      "foto_alt": "Caixa verde com seis brigadeiros decorados de Natal"
-    },
-    {
-      "foto": "/assets/img/produtos/natal-torta-morango.webp",
-      "foto_alt": "Torta no pote com morangos e suspiros"
-    }
-  ]
+  "mesa_titulo": "",
+  "mesa_titulo_italico": "",
+  "mesa_texto": "",
+  "mesa_botao": "",
+  "galeria": []
 }

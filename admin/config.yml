@@ -132,7 +132,8 @@ singletons:
         summary: "{{nome}} · R$ {{preco}}"
         fields:
           - { name: nome, label: "Nome", widget: string }
-          - { name: preco, label: "Preço (sem R$)", widget: string, required: false, pattern: ["^\\d+,\\d{2}$", "Use vírgula e dois centavos. Ex.: 55,00"], hint: "Ex.: 55,00. Vazio esconde o preço." }
+          - { name: grupo, label: "Grupo", widget: string, required: false, hint: "Ex.: Panetones, Docinhos e mimos, Sobremesas para a ceia. Produtos do mesmo grupo aparecem juntos, com esse título." }
+          - { name: preco, label: "Preço (sem R$)", widget: string, required: false, pattern: ["^\\d+,\\d{2}( a \\d+,\\d{2})?$", "Use vírgula e dois centavos. Ex.: 55,00 ou 45,00 a 50,00"], hint: "Ex.: 55,00 ou 45,00 a 50,00. Vazio esconde o preço." }
           - { name: descricao, label: "Descrição", widget: text, required: false }
           - { name: foto, label: "Foto", widget: image, required: false, hint: "Foto em pé fica melhor. Pode mandar direto do celular: o painel deixa leve." }
           - { name: foto_alt, label: "Descrição da foto (para quem não enxerga e para o Google)", widget: string, required: false }
