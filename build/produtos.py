@@ -68,18 +68,30 @@ CATEGORIAS = [
     },
 ]
 
+# Natal 2026: nomes, descrições e preços do cardápio "Menu Natalino 2026" (PDF enviado pela TUCA em 30/11/2026).
 NATAL = {
     "id": "natal",
     "nome": "Natal 2026",
     "intro": "Edição de temporada.",
     "itens": [
-        ("Panetone cookie de ninho com Nutella", "120,00", "Recheado com brigadeiro branco cremoso, pedaços de cookie e uma generosa camada de Nutella. Em média 850 g."),
-        ("Panetone brownie com caramelo", "100,00", "Massa macia e intensa, recheada com caramelo salgado e brigadeiro cremoso. Em média 850 g."),
-        ("Panetone com gotas de chocolate", "55,00", "Massa artesanal, macia e aromática, com aromas naturais e generosas gotas de chocolate."),
-        ("Mini panetone", "50,00", "Recheado com brigadeiro branco cremoso, pedaços de cookie e uma generosa camada de Nutella."),
-        ("Mini panetone brownie com caramelo", "45,00", "Massa macia e intensa, recheada com caramelo salgado, brownie e brigadeiro cremoso."),
-        ("Biscoitinhos", "22,00", "8 biscoitinhos caseiros que derretem na boca, recheados com doce de leite."),
-        ("Pão de mel", "20,00", "Massa caseira fofinha com especiarias, recheada com doce de leite e casquinha de chocolate."),
+        ("Panetone cookie de ninho com Nutella", "120,00", "Recheado com muito brigadeiro branco cremoso, pedaços de cookie e uma generosa camada de Nutella. Uma combinação irresistível para os amantes de chocolate e leite Ninho. Em média 850 g."),
+        ("Panetone nuvem", "120,00", "Uma combinação especial de brigadeiro cremoso, pedaços de brownie e nossa irresistível nhá de Ninho. Acompanha um potinho extra de nhá para você finalizar seu panetone. Em média 850 g."),
+        ("Panetone brownie com caramelo", "100,00", "Massa de brownie macia e intensa, recheada com caramelo salgado e brigadeiro cremoso. Uma combinação irresistível de chocolate, doce e um toque de sal na medida certa. Em média 850 g."),
+        ("Panetone com gotas de chocolate", "55,00", "Massa artesanal, macia e aromática, preparada com aromas naturais e generosas gotas de chocolate. Um clássico natalino feito com carinho e sabor na medida certa!"),
+        ("Mini panetones", "45,00 a 50,00", "Aproximadamente 200 g cada. Cookie de Ninho com Nutella, R$ 50,00. Brownie com caramelo, R$ 45,00. Nuvem, R$ 45,00."),
+        ("Doces natalinos", "40,00", "Caixinha com 6 docinhos variados, sendo 3 carimbados e 3 decorados com detalhes em pasta de leite Ninho."),
+        ("Docinhos natalinos", "22,00", "Caixinha com 4 docinhos variados, sendo 2 carimbados e 2 decorados com detalhes em pasta de leite Ninho."),
+        ("Pão de mel", "20,00", "Massa caseira fofinha com toque de especiarias, recheada com doce de leite e coberta com uma fina e delicada casquinha de chocolate."),
+        ("Biscoitos natalinos", "22,00", "8 biscoitinhos caseiros, delicados e que derretem na boca, recheados com doce de leite. Podemos carimbar com a logo da sua marca!"),
+        ("Bombom cookie", "22,00", "8 unidades de uma combinação deliciosa: uma camada de cookie e outra de chocolate."),
+        ("Bites de brownie", "25,00", "Pedacinhos de brownie macios, cobertos com uma deliciosa camada de chocolate."),
+        ("Guirlanda de brownie", "140,00", "Base de brownie macio, recheada com brigadeiro cremoso e decorada com morangos frescos, cerejas e um delicado laço natalino."),
+        ("Guirlanda choux cream", "160,00", "10 choux cream recheadas com nosso creme aerado de pistache, finalizadas com ganache de chocolate nobre, pedaços de pistache e um lindo laço decorativo. Uma combinação delicada e sofisticada!"),
+        ("Torta Charlotte", "165,00", "Delicadas camadas de pão de ló, creme pâtissière e geleia artesanal de morango, envolvidas por biscoitos champanhe e finalizadas com frutas vermelhas. Uma sobremesa clássica, leve e delicada! Serve de 8 a 10 pessoas."),
+        ("Travessa de brownie", "150,00", "Uma sobremesa generosa, com aproximadamente 2 kg, ideal para compartilhar. Serve de 10 a 12 pessoas e combina camadas de nhá de Ninho, brigadeiro cremoso e brownie, intercaladas para uma mistura irresistível de texturas e sabores!"),
+        ("Banana pudding", "140,00", "Camadas de creme inglês, nhá de Ninho, banana caramelizada com flor de sal e biscoito maltado. Uma combinação delicada e cremosa, com o equilíbrio perfeito entre doce e salgado. Serve de 10 a 12 pessoas!"),
+        ("Pavlova desconstruída", "150,00", "Uma combinação delicada de creme inglês, geleia de morango, nhá de Ninho e discos crocantes de suspiro. Uma sobremesa leve, cremosa e cheia de texturas. Aproximadamente 2 kg, serve de 10 a 12 pessoas!"),
+        ("Panelinha de cookie", "120,00", "Nosso famoso cookie de Red Velvet, recheado com brigadeiro branco cremoso e geleia artesanal de morango. Uma combinação irresistível, perfeita para compartilhar! Aproximadamente 1 kg, serve de 6 a 8 pessoas."),
     ],
 }
 
@@ -93,16 +105,35 @@ ENCOMENDA = [
 
 # Destaques da vitrine (nomes precisam existir nas categorias acima).
 DESTAQUES = ["Palha italiana", "Nutella", "Crookie", "Brownie Snickers", "Pistache", "Croissant queijudo"]
-DESTAQUES_NATAL = ["Panetone cookie de ninho com Nutella", "Panetone brownie com caramelo",
-                   "Panetone com gotas de chocolate", "Mini panetone", "Biscoitinhos", "Pão de mel"]
+# Vitrine de Natal em grupos (nomes precisam existir em NATAL).
+GRUPOS_NATAL = [
+    ("Panetones", ["Panetone cookie de ninho com Nutella", "Panetone nuvem", "Panetone brownie com caramelo",
+                   "Panetone com gotas de chocolate", "Mini panetones"]),
+    ("Docinhos e mimos", ["Doces natalinos", "Docinhos natalinos", "Pão de mel", "Biscoitos natalinos",
+                          "Bombom cookie", "Bites de brownie"]),
+    ("Sobremesas para a ceia", ["Guirlanda de brownie", "Guirlanda choux cream", "Torta Charlotte",
+                                "Travessa de brownie", "Banana pudding", "Pavlova desconstruída", "Panelinha de cookie"]),
+]
 
 FOTOS = {
-    "Panetone cookie de ninho com Nutella": ("panetone-ninho-nutella", "Panetone cortado mostrando o recheio cremoso, com caixa da Homemade"),
-    "Panetone brownie com caramelo": ("panetone-brownie-caramelo", "Panetone cortado com recheio de brownie e caramelo"),
+    "Panetone cookie de ninho com Nutella": ("panetone-ninho-nutella", "Panetone cortado com recheio de brigadeiro branco, cookie e Nutella, com caixa da Homemade"),
+    "Panetone brownie com caramelo": ("panetone-brownie-caramelo", "Panetone de brownie cortado com recheio de caramelo e brigadeiro"),
     "Panetone com gotas de chocolate": ("panetone-gotas-chocolate", "Panetone inteiro na forma, com caixa Feliz Natal"),
-    "Mini panetone": ("mini-panetone", "Latas de mini panetone da Homemade e um mini panetone"),
-    "Biscoitinhos": ("biscoitinhos", "Biscoitinhos recheados de doce de leite no saquinho de presente"),
+    "Mini panetones": ("mini-panetone", "Latas de mini panetone da Homemade e um mini panetone"),
+    "Biscoitos natalinos": ("biscoitinhos", "Biscoitinhos recheados de doce de leite no saquinho de presente"),
     "Pão de mel": ("pao-de-mel", "Pão de mel com casquinha de chocolate, embrulhado em tecido xadrez"),
+    "Panetone nuvem": ("panetone-nuvem", "Panetone cortado com brigadeiro e brownie, recebendo nhá de Ninho por cima"),
+    "Doces natalinos": ("natal-doces-caixa-6", "Caixa verde com seis docinhos de Natal decorados e cartão"),
+    "Docinhos natalinos": ("natal-docinhos-caixa-4", "Caixinha com quatro docinhos de Natal decorados"),
+    "Bombom cookie": ("bombom-cookie", "Saquinho de bombons de cookie com chocolate ao lado da embalagem da Homemade"),
+    "Bites de brownie": ("bites-de-brownie", "Pedacinhos de brownie cobertos de chocolate no saquinho de presente"),
+    "Guirlanda de brownie": ("guirlanda-de-brownie", "Guirlanda de brownie com morangos, cerejas e laço vermelho"),
+    "Guirlanda choux cream": ("guirlanda-choux-cream", "Guirlanda de choux cream com pistache, ganache e laço vermelho"),
+    "Torta Charlotte": ("torta-charlotte", "Torta Charlotte cortada, com camadas de pão de ló, creme e frutas vermelhas"),
+    "Travessa de brownie": ("travessa-de-brownie", "Travessa de brownie em camadas com farofa de brownie por cima"),
+    "Banana pudding": ("banana-pudding", "Banana pudding em camadas com biscoito maltado por cima"),
+    "Pavlova desconstruída": ("pavlova-desconstruida", "Pavlova com suspiros, morangos e camadas de creme e geleia"),
+    "Panelinha de cookie": ("panelinha-de-cookie", "Panelinha de cookie red velvet sendo servida com colher"),
     "Bolos de festa": ("bolo-de-festa-colorido", "Bolo de festa alto decorado com babados coloridos em rosa, lilás, amarelo e azul, com laços de fita rosa"),
     "Bentô cake": ("bento-cake-azul", "Bentô cake decorado em azul e branco na embalagem, com cartão"),
     "Cestas": ("cesta-cafe-da-manha", "Cesta vermelha com pães, bolo, suco, salgados e laço de presente"),

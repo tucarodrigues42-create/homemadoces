@@ -14,8 +14,8 @@ import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "build"))
-from produtos import (CATEGORIAS, NATAL, ENCOMENDA, DESTAQUES, DESTAQUES_NATAL,  # noqa: E402
-                      FOTOS, GALERIA_NATAL, PREPARO_FOTO)
+from produtos import (CATEGORIAS, NATAL, ENCOMENDA, DESTAQUES, GRUPOS_NATAL,  # noqa: E402
+                      FOTOS, PREPARO_FOTO)
 
 SITE_URL = "https://homemadedoces.com.br/"  # trocar quando houver domínio próprio
 WHATSAPP = ("https://api.whatsapp.com/send/?phone=5582999556652&amp;text=Ol%C3%A1%21+Vim+pelo+site+da+Homemade"
@@ -84,6 +84,12 @@ def categoria(c, aberta=False):
             f'{intro}<ul class="menu-list">{itens}</ul></details>')
 
 
+def grupos_natal():
+    return "\n      ".join(
+        f'<h3 class="natal-sub">{e(t)}</h3>\n      <ul class="product-grid">\n        {destaques(nomes, [NATAL])}\n      </ul>'
+        for t, nomes in GRUPOS_NATAL)
+
+
 def secao_natal():
     return f'''<section class="section section-natal" id="natal" aria-labelledby="natal-title">
     <div class="container">
@@ -94,19 +100,7 @@ def secao_natal():
         </div>
         <p class="lead">Edição de temporada. Peça pelo Instadelivery ou encomende para presentear.</p>
       </div>
-      <ul class="product-grid">
-        {destaques(DESTAQUES_NATAL, [NATAL])}
-      </ul>
-      <div class="natal-mesa">
-        <div class="natal-mesa-text">
-          <h3>Mesa de Natal <em>sob encomenda.</em></h3>
-          <p>Tortas no pote, guirlandas e caixas de brigadeiro para a ceia. Sabores, tamanhos e preços pelo WhatsApp.</p>
-          <a class="btn btn-ghost" href="{WHATSAPP}" target="_blank" rel="noopener">Encomendar pelo WhatsApp</a>
-        </div>
-        <ul class="natal-gallery">
-          {"".join(f"<li>{img(s, a, '(min-width: 1000px) 16vw, 50vw')}</li>" for s, a in GALERIA_NATAL)}
-        </ul>
-      </div>
+      {grupos_natal()}
       <div class="menu-full">
         {categoria(NATAL, aberta=True)}
       </div>
