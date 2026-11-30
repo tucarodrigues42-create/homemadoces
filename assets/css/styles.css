@@ -221,6 +221,9 @@ ul { margin: 0; padding: 0; list-style: none; }
 .section-natal .menu-list .price { color: var(--creme); }
 .section-natal .cat-intro, .section-natal .menu-cat summary .count { color: rgba(255, 246, 234, .72); }
 .section-natal .product img { background: #3A261B; }
+.natal-sub { font-family: var(--font-display); font-size: clamp(1.6rem, 1.6vw + 1rem, 2.2rem); line-height: 1; margin: clamp(32px, 5vw, 52px) 0 16px; color: var(--creme); }
+.section-natal .section-head + .natal-sub { margin-top: 0; }
+.section-natal .product-grid + .menu-full { margin-top: clamp(40px, 6vw, 64px); }
 .natal-mesa { margin-top: clamp(40px, 6vw, 64px); display: grid; gap: 20px; }
 .natal-mesa-text { display: flex; flex-direction: column; gap: 12px; align-items: flex-start; }
 .natal-mesa-text h3 { font-family: var(--font-display); font-size: clamp(2rem, 2.4vw + 1rem, 2.8rem); line-height: 1; }
