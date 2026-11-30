@@ -88,7 +88,7 @@ ENCOMENDA = [
     ("Bentô cake", "Personalizado do seu jeito. Você escolhe o sabor, as cores, a decoração e a frase escrita no topo. O bolinho certo para comemorar a dois ou surpreender alguém."),
     ("Bolos de festa", "Para aniversários, casamentos, chás, batizados e todas as datas que merecem uma mesa bonita. Do bolo simples ao de vários andares, decorado de acordo com o tema da sua festa."),
     ("Docinhos", "Docinhos para a mesa da festa ou para presentear. Você escolhe os sabores, a quantidade e a decoração, e a gente monta a caixa do seu jeito."),
-    ("Cestas", "Monte a cesta do seu jeito. Você escolhe os doces, os mimos e o tamanho, e a gente prepara tudo com carinho, pronto para presentear."),
+    ("Cestas", "Temos diversas opções de cestas, cada uma preparada com muito carinho para diferentes momentos e ocasiões. Escolha a que mais combina com você e surpreenda alguém especial!"),
 ]
 
 # Destaques da vitrine (nomes precisam existir nas categorias acima).
