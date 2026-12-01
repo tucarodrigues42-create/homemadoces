@@ -7,7 +7,10 @@ Saída:
   dist/preview-*.html arquivos únicos (CSS, JS e imagens embutidos) para pré-visualização
 """
 import base64
+import hashlib
 import html
+import json
+import re
 import urllib.parse
 import pathlib
 import sys
@@ -20,6 +23,8 @@ from produtos import (CATEGORIAS, NATAL, ENCOMENDA, DESTAQUES, GRUPOS_NATAL,  # 
 SITE_URL = "https://homemadedoces.com.br/"  # trocar quando houver domínio próprio
 WHATSAPP = ("https://api.whatsapp.com/send/?phone=5582999556652&amp;text=Ol%C3%A1%21+Vim+pelo+site+da+Homemade"
             "+e+quero+fazer+uma+encomenda.&amp;type=phone_number&amp;app_absent=0")
+# ID de medição do Google Analytics 4 (começa com "G-"). Vazio = sem Analytics no site.
+GA4_ID = "G-6GX8VVTJR5"
 MARQUEE_ITENS = ["Bentô cake", "Bolos de festa", "Doces", "Cookies", "Cestas"]
 CHEVRON = ('<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" '
            'stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>')
@@ -135,6 +140,31 @@ def marquee():
     return f'<div class="marquee-group">{itens}</div>'
 
 
+def analytics(inline=False):
+    # Só entra no site quando houver GA4_ID e fora das prévias de arquivo único.
+    if not GA4_ID or inline:
+        return ""
+    return (f'<script async src="https://www.googletagmanager.com/gtag/js?id={GA4_ID}"></script>\n'
+            f'<script src="/assets/js/analytics.js" data-ga="{GA4_ID}" defer></script>')
+
+
+def checar_csp(html_pagina):
+    # O CSP do vercel.json só deixa rodar scripts embutidos cujo hash esteja lá.
+    # Se um script embutido mudar, o build para e avisa qual hash colocar.
+    csp = next(h["value"] for regra in json.loads((ROOT / "vercel.json").read_text(encoding="utf-8"))["headers"]
+               for h in regra["headers"] if h["key"] == "Content-Security-Policy")
+    for corpo in re.findall(r"<script>(.*?)</script>", html_pagina, re.S):
+        hsh = "sha256-" + base64.b64encode(hashlib.sha256(corpo.encode()).digest()).decode()
+        assert hsh in csp, f"script embutido mudou: coloque '{hsh}' no Content-Security-Policy do vercel.json"
+
+
+def render_404():
+    out = ((ROOT / "build" / "404.template.html").read_text(encoding="utf-8")
+           .replace("{{WHATSAPP}}", WHATSAPP).replace("{{ANALYTICS}}", analytics()))
+    assert "{{" not in out, "placeholder sem substituir"
+    return out
+
+
 def render(com_natal, inline=False, so_abertura=False):
     tpl = (ROOT / "build" / "index.template.html").read_text(encoding="utf-8")
     cardapio = '<div class="menu-columns">' + "".join(categoria(c) for c in CATEGORIAS) + "</div>"
@@ -145,6 +175,7 @@ def render(com_natal, inline=False, so_abertura=False):
     out = (tpl.replace("{{CSS}}", css).replace("{{JS}}", js)
            .replace("{{SITE_URL}}", SITE_URL).replace("{{WHATSAPP}}", WHATSAPP)
            .replace("{{MARQUEE}}", marquee())
+           .replace("{{ANALYTICS}}", analytics(inline))
            .replace("{{CARDAPIO}}", cardapio)
            .replace("{{ENCOMENDA}}", encomenda())
            .replace("{{PREPARO_FOTO}}", img(*PREPARO_FOTO, sizes="(min-width: 1000px) 42vw, 100vw").replace('<img ', '<img class="split-media" '))
@@ -168,7 +199,9 @@ def render(com_natal, inline=False, so_abertura=False):
 
 
 if __name__ == "__main__":
+    checar_csp(render(True))
     (ROOT / "index.html").write_text(render(True), encoding="utf-8")
+    (ROOT / "404.html").write_text(render_404(), encoding="utf-8")
     (ROOT / "sem-natal.html").write_text(render(False), encoding="utf-8")
     dist = ROOT / "dist"
     dist.mkdir(exist_ok=True)
