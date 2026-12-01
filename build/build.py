@@ -24,7 +24,7 @@ SITE_URL = "https://homemadedoces.com.br/"  # trocar quando houver domínio pró
 WHATSAPP = ("https://api.whatsapp.com/send/?phone=5582999556652&amp;text=Ol%C3%A1%21+Vim+pelo+site+da+Homemade"
             "+e+quero+fazer+uma+encomenda.&amp;type=phone_number&amp;app_absent=0")
 # ID de medição do Google Analytics 4 (começa com "G-"). Vazio = sem Analytics no site.
-GA4_ID = ""
+GA4_ID = "G-6GX8VVTJR5"
 MARQUEE_ITENS = ["Bentô cake", "Bolos de festa", "Doces", "Cookies", "Cestas"]
 CHEVRON = ('<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" '
            'stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>')

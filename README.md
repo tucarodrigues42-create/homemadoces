@@ -16,7 +16,7 @@ Textos entre colchetes, como `[DEPOIMENTO REAL DE CLIENTE 1]`, são espaços res
 
 ## Google Analytics (GA4)
 
-Pronto, mas desligado. Para ativar, coloque o ID de medição em `GA4_ID` no `build/build.py` (ex.: `GA4_ID = "G-ABC123"`) e rode o build. Cada clique em botão de pedido envia o evento `clique_pedido` com `canal` (instadelivery, ifood, whatsapp), `local` e, nos cards, `produto`. No GA4, marque `clique_pedido` como evento-chave.
+Ligado com o ID `G-6GX8VVTJR5`. Para trocar, mude o ID de medição em `GA4_ID` no `build/build.py` (ex.: `GA4_ID = "G-ABC123"`) e rode o build. Cada clique em botão de pedido envia o evento `clique_pedido` com `canal` (instadelivery, ifood, whatsapp), `local` e, nos cards, `produto`. No GA4, marque `clique_pedido` como evento-chave.
 
 ## Página 404 e segurança
 
