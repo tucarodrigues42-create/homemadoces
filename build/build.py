@@ -23,6 +23,10 @@ from produtos import (CATEGORIAS, NATAL, ENCOMENDA, DESTAQUES, GRUPOS_NATAL,  # 
 SITE_URL = "https://homemadedoces.com.br/"  # trocar quando houver domínio próprio
 WHATSAPP = ("https://api.whatsapp.com/send/?phone=5582999556652&amp;text=Ol%C3%A1%21+Vim+pelo+site+da+Homemade"
             "+e+quero+fazer+uma+encomenda.&amp;type=phone_number&amp;app_absent=0")
+# Crédito no rodapé: WhatsApp da ACUT.PAGES (quem fez o site), com mensagem pronta.
+ACUT_NUMERO = "55XXXXXXXXXXX"  # TODO: número da ACUT.PAGES confirmado pela TUCA
+ACUT_WHATSAPP = (f"https://api.whatsapp.com/send/?phone={ACUT_NUMERO}&amp;text=Ol%C3%A1%21+Vi+o+site+da+Homemade"
+                 "+e+quero+uma+p%C3%A1gina+como+essa+para+o+meu+neg%C3%B3cio.&amp;type=phone_number&amp;app_absent=0")
 # ID de medição do Google Analytics 4 (começa com "G-"). Vazio = sem Analytics no site.
 GA4_ID = "G-6GX8VVTJR5"
 MARQUEE_ITENS = ["Bentô cake", "Bolos de festa", "Doces", "Cookies", "Cestas"]
@@ -174,6 +178,7 @@ def render(com_natal, inline=False, so_abertura=False):
         else '<script src="assets/js/main.js" defer></script>'
     out = (tpl.replace("{{CSS}}", css).replace("{{JS}}", js)
            .replace("{{SITE_URL}}", SITE_URL).replace("{{WHATSAPP}}", WHATSAPP)
+           .replace("{{ACUT_WHATSAPP}}", ACUT_WHATSAPP)
            .replace("{{MARQUEE}}", marquee())
            .replace("{{ANALYTICS}}", analytics(inline))
            .replace("{{CARDAPIO}}", cardapio)
